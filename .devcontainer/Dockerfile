@@ -18,13 +18,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 WORKDIR /workspace
 
-# Create and use a virtual environment
-RUN python -m venv /opt/venv
-ENV PATH="/opt/venv/bin:${PATH}"
-
 # Install PyTorch (CUDA 12.1)
-RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+RUN pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
 
 # Install requirements
 COPY requirements.txt .
