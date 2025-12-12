@@ -1,0 +1,7 @@
+timm==0.8.13.dev0
+lapx>=0.5.2
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.51.0
+git+https://github.com/WildChlamydia/MiVOLO.git
+accelerate==1.8.1
