@@ -1,0 +1,29 @@
+{
+  "name": "Aging Prediction Team",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+
+  "runArgs": [
+    "--gpus", "all",
+    "--shm-size", "8g"
+  ],
+
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/bin/python"
+      },
+      "extensions": [
+        "ms-python.python",          // Python language support
+        "ms-python.pylint",          // Linter
+        "ms-toolsai.jupyter",        // Jupyter Notebook support
+        "njpwerner.autodocstring",   // Generates docstrings automatically
+        "donjayamanne.githistory"    // visual git history
+      ]
+    }
+  },
+
+  "remoteUser": "root"
+}

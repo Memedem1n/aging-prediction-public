@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.git/
+.gitignore
+.devcontainer/
+.vscode/
+env/
+venv/
+.venv/
+*.env
+data/
+weights/
+model_wrappers/
+*.pth
+*.onnx
+.DS_Store

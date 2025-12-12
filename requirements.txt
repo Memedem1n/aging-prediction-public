@@ -1,0 +1,11 @@
+torch
+torchvision
+torchaudio
+opencv-python
+timm
+mlflow
+scikit-learn
+pandas
+matplotlib
+pyyaml
+omegaconf
